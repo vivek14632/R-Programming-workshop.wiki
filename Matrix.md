@@ -1,3 +1,4 @@
+	> library('datasets')
 	> WorldPhones
 		 N.Amer Europe Asia S.Amer Oceania Africa Mid.Amer
 	1951  45939  21574 2876   1815    1646     89      555
