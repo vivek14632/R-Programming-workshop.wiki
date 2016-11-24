@@ -19,3 +19,15 @@
 	> myvector=c(1,2,3)
 	> myvector
 	[1] 1 2 3
+
+
+	#Addition of two vectors
+	> vector1=rep(10,10)
+	> vector1
+	 [1] 10 10 10 10 10 10 10 10 10 10
+	> vector2=rep(20,10)
+	> vector2
+	 [1] 20 20 20 20 20 20 20 20 20 20
+	> vector1+vector2
+	 [1] 30 30 30 30 30 30 30 30 30 30
+	> 
