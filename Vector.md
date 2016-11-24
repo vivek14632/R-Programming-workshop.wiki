@@ -3,3 +3,9 @@
 	 [1] 0 0 0 0 0 0 0 0 0 0
 	> class(newVector)
 	[1] "numeric"
+	
+	> newVector=rep(1.1,10)
+	> newVector
+	 [1] 1.1 1.1 1.1 1.1 1.1 1.1 1.1 1.1 1.1 1.1
+	> class(newVector)
+	[1] "numeric"
