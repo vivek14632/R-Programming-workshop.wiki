@@ -15,3 +15,7 @@
 	 [1] TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE
 	> class(newVector)
 	[1] "logical"
+
+	> myvector=c(1,2,3)
+	> myvector
+	[1] 1 2 3
