@@ -21,7 +21,7 @@
 	[1] 1 2 3
 
 
-	#Addition of two vectors
+	# Vector addition
 	> vector1=rep(10,10)
 	> vector1
 	 [1] 10 10 10 10 10 10 10 10 10 10
@@ -31,6 +31,10 @@
 	> vector1+vector2
 	 [1] 30 30 30 30 30 30 30 30 30 30
 
-	 # Multiplication of two vectors
+	 # Vector multiplication
 	> vector1*vector2
 	 [1] 200 200 200 200 200 200 200 200 200 200
+
+	# Vector division
+	> vector1/vector2
+	 [1] 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5
