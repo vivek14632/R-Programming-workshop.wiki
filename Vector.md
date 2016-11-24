@@ -30,4 +30,7 @@
 	 [1] 20 20 20 20 20 20 20 20 20 20
 	> vector1+vector2
 	 [1] 30 30 30 30 30 30 30 30 30 30
-	> 
+
+	 # Multiplication of two vectors
+	> vector1*vector2
+	 [1] 200 200 200 200 200 200 200 200 200 200
