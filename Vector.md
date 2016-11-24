@@ -9,3 +9,9 @@
 	 [1] 1.1 1.1 1.1 1.1 1.1 1.1 1.1 1.1 1.1 1.1
 	> class(newVector)
 	[1] "numeric"
+	
+	> newVector=rep(TRUE,10)
+	> newVector
+	 [1] TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE
+	> class(newVector)
+	[1] "logical"
