@@ -13,3 +13,5 @@
 	[100]  1.21948199
 	> vector1<-rnorm(100,1,1)
 	> hist(vector1)
+
+![histogram](https://github.com/vivek14632/R-Programming-workshop/blob/master/image1.png)
